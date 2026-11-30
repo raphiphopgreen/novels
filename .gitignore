@@ -1,0 +1,20 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
+
+# 临时文件
+*.tmp
+*.bak
+*.orig
+*~
+
+# 构建与草稿
+_build/
+drafts/
+*.log
